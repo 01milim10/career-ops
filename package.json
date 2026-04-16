@@ -14,7 +14,8 @@
     "update": "node update-system.mjs apply",
     "rollback": "node update-system.mjs rollback",
     "liveness": "node check-liveness.mjs",
-    "scan": "node scan.mjs"
+    "scan": "node scan.mjs",
+    "dashboard": "node web-dashboard.mjs"
   },
   "keywords": [
     "ai",
@@ -33,5 +34,9 @@
   "dependencies": {
     "js-yaml": "^4.1.1",
     "playwright": "^1.58.1"
+  },
+  "devDependencies": {
+    "docx": "^9.6.1",
+    "express": "^5.2.1"
   }
 }
